@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+{% load crispy_forms_tags %}
+<div class="container mt-5 p-5 text-center  ">
+
+
+<h2>UserHome page</h2>
+     <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{form|crispy}}
+        <input type="submit">
+     </form>
+
+
+</div>
+{% endblock %}
